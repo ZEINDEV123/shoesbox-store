@@ -1,0 +1,8 @@
+name = "shoesbox-store"
+main = "worker.js"
+compatibility_date = "2024-11-01"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "shoesbox-db"
+database_id = "8e14baa2-ac96-4b69-97b3-b75499487bac"
